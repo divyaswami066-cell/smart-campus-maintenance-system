@@ -1,0 +1,2 @@
+package com.campus.maintenance.repository; import com.campus.maintenance.model.Asset; import org.springframework.data.jpa.repository.JpaRepository; import java.util.List;
+public interface AssetRepository extends JpaRepository<Asset,Long> { boolean existsByAssetCode(String code); List<Asset> findByDepartmentId(Long id); List<Asset> findByAssetTypeIgnoreCase(String type); List<Asset> findByAssetStatusIgnoreCase(String status); }

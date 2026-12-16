@@ -1,0 +1,371 @@
+﻿{
+    "variable":  [
+                     {
+                         "key":  "baseUrl",
+                         "value":  "http://localhost:8080"
+                     }
+                 ],
+    "info":  {
+                 "name":  "CampusCare Maintenance API",
+                 "schema":  "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+             },
+    "item":  [
+                 {
+                     "name":  "All REST endpoints",
+                     "item":  [
+                                  {
+                                      "name":  "POST department",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\"departmentName\":\"Computer Science\",\"building\":\"Block A\",\"floor\":2}",
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "POST",
+                                                      "url":  "{{baseUrl}}/api/departments",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET departments",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/departments"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET department by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/departments/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "PUT department",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\"departmentName\":\"Computer Science\",\"building\":\"Block A\",\"floor\":2}",
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "PUT",
+                                                      "url":  "{{baseUrl}}/api/departments/1",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "DELETE department",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "url":  "{{baseUrl}}/api/departments/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "POST user",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\"name\":\"Demo User\",\"email\":\"demo@example.edu\",\"password\":\"ChangeMe123\",\"phone\":\"9876543210\",\"role\":\"FACULTY\",\"department\":{\"id\":1}}",
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "POST",
+                                                      "url":  "{{baseUrl}}/api/users",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET users",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/users"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET user by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/users/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "PUT user",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\"name\":\"Demo User\",\"email\":\"demo@example.edu\",\"password\":\"ChangeMe123\",\"phone\":\"9876543210\",\"role\":\"FACULTY\",\"department\":{\"id\":1}}",
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "PUT",
+                                                      "url":  "{{baseUrl}}/api/users/1",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "DELETE user",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "url":  "{{baseUrl}}/api/users/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET users by role",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/users/role/TECHNICIAN"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET users by department",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/users/department/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "POST asset",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\"assetName\":\"Demo Desktop\",\"assetCode\":\"DEMO-001\",\"assetType\":\"COMPUTER\",\"department\":{\"id\":1},\"location\":\"Lab 1\",\"purchaseDate\":\"2025-06-15\",\"assetStatus\":\"ACTIVE\"}",
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "POST",
+                                                      "url":  "{{baseUrl}}/api/assets",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET assets",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/assets"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET asset by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/assets/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "PUT asset",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\"assetName\":\"Demo Desktop\",\"assetCode\":\"DEMO-001\",\"assetType\":\"COMPUTER\",\"department\":{\"id\":1},\"location\":\"Lab 1\",\"purchaseDate\":\"2025-06-15\",\"assetStatus\":\"ACTIVE\"}",
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "PUT",
+                                                      "url":  "{{baseUrl}}/api/assets/1",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "DELETE asset",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "url":  "{{baseUrl}}/api/assets/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET assets by department",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/assets/department/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET assets by type",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/assets/type/COMPUTER"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET assets by status",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/assets/status/ACTIVE"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "POST request",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\"title\":\"Computer not starting\",\"description\":\"Desktop does not boot\",\"priority\":\"HIGH\",\"userId\":1,\"assetId\":1}",
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "POST",
+                                                      "url":  "{{baseUrl}}/api/requests",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET requests",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/requests"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET request by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/requests/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "PUT request",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\"title\":\"Computer not starting\",\"description\":\"Desktop does not boot\",\"priority\":\"HIGH\"}",
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "PUT",
+                                                      "url":  "{{baseUrl}}/api/requests/1",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "DELETE request",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "url":  "{{baseUrl}}/api/requests/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET requests by user",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/requests/user/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET requests by status",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/requests/status/OPEN"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET requests by priority",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/requests/priority/HIGH"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "Assign technician",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "url":  "{{baseUrl}}/api/requests/1/assign/4?admin=true"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "Update request status",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "url":  "{{baseUrl}}/api/requests/1/status/IN_PROGRESS?technicianId=4"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "POST maintenance update",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\"request\":{\"id\":1},\"technician\":{\"id\":4},\"updateDescription\":\"Checked power supply and replaced cable.\",\"updatedStatus\":\"IN_PROGRESS\"}",
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "POST",
+                                                      "url":  "{{baseUrl}}/api/maintenance-updates",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET maintenance updates",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/maintenance-updates"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET maintenance update by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/maintenance-updates/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "PUT maintenance update",
+                                      "request":  {
+                                                      "body":  {
+                                                                   "raw":  "{\"updateDescription\":\"Replaced cable; confirmed boot.\",\"updatedStatus\":\"RESOLVED\"}",
+                                                                   "mode":  "raw"
+                                                               },
+                                                      "method":  "PUT",
+                                                      "url":  "{{baseUrl}}/api/maintenance-updates/1",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json"
+                                                                     }
+                                                                 ]
+                                                  }
+                                  },
+                                  {
+                                      "name":  "DELETE maintenance update (blocked to preserve history)",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "url":  "{{baseUrl}}/api/maintenance-updates/1"
+                                                  }
+                                  },
+                                  {
+                                      "name":  "GET updates by request",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "url":  "{{baseUrl}}/api/maintenance-updates/request/1"
+                                                  }
+                                  }
+                              ]
+                 }
+             ]
+}
